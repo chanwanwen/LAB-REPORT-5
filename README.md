@@ -21,14 +21,20 @@ A simple image recognition web application developed with Streamlit and PyTorch.
 
 ## Application Preview
 
-### Image Input
-![Image Input](screenshots/image_input.png)
+### Main page
+![Main page](screenshots/Main_page.png)
+
+### Image Input Upload
+![Image Input Upload](screenshots/upload_image.png)
+
+### Image Input Webcam
+![Image Input Webcam](screenshots/webcam.png)
 
 ### Classification Output
-![Classification Output](screenshots/classification.png)
+![Classification Output](screenshots/result.png)
 
 ### Confidence Visualization
-![Confidence Chart](screenshots/bar_chart.png)
+![Confidence Chart](screenshots/prediction_chart.png)
 
 ## Getting Started
 

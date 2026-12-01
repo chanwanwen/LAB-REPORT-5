@@ -6,7 +6,7 @@
 
 A simple image recognition web application developed with Streamlit and PyTorch. It uses a pre-trained ResNet18 model to classify images into 1,000 ImageNet categories, running entirely on CPU.
 
-**Live Application:** [Add your Streamlit URL]
+**Live Application:**  https://lab-report-5-d5zbbgkapp23dwnpdxwoqbh.streamlit.app/
 
 ## Key Features
 
